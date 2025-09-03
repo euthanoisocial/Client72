@@ -1,0 +1,1628 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Interface.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Interface.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_NewVip.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_NewVip.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_QuanHam.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_QuanHam.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protocol.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Protocol.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Interface.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Interface.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_EventClick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_EventClick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\MiniMap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMapTron.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\MiniMapTron.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CMacroUIEx.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CMacroUIEx.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Central.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Central.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMap.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\MiniMap.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protect.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Protect.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_MobileAvt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_MobileAvt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CSCharacterS13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CSCharacterS13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ThueFlag.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\ThueFlag.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protect.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Protect.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HWID.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\HWID.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.rc||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Main.rc||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Ranking.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Ranking.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Controller.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Controller.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ToolKit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_ToolKit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewUIMyInventory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\NewUIMyInventory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CharacterMachine.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CharacterMachine.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Ranking.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Ranking.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomRankUser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CustomRankUser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\NewsSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WindowsStruct.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\WindowsStruct.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\NewsSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\DailyReward.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\DailyReward.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ItemTooltip.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\ItemTooltip.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Pet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Pet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protocol.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Protocol.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Luna_CNewflag.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Luna_CNewflag.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HealthBar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\HealthBar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\User.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\User.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\User.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\User.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_DameRender.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_DameRender.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Luna_CNewflag.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Luna_CNewflag.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HealthBar.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\HealthBar.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WSclient.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\WSclient.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\BuffIcon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\BuffIcon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomFont.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CustomFont.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\LoginMainWin.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\LoginMainWin.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Reconnect.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Reconnect.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Text.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Text.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomFont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CustomFont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WindowsQuest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\WindowsQuest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomRankUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CustomRankUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ViewCharItem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\ViewCharItem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Defines.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Defines.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ToolKit.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_ToolKit.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ChoTroi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\ChoTroi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CongPoint.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_CongPoint.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SItemOption.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SItemOption.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomLucChien.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CustomLucChien.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ItemTooltip.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\ItemTooltip.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\JCSceneCreate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\JCSceneCreate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Central.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Central.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Notice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Notice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CUIMng.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CUIMng.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ItemLocker.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_ItemLocker.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Common.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Common.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Common.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Common.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CB_ArenaPvP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CB_ArenaPvP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsBoard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\NewsBoard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ThanMa.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_ThanMa.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NoticeSelectServer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\NoticeSelectServer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\postInterface.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\postInterface.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CtcMini.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_CtcMini.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GlobalMessage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\GlobalMessage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ServerInfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\ServerInfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HackCheck.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\HackCheck.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Import.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Import.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HackCheck.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\HackCheck.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CongHuongV2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_CongHuongV2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Util.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Util.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomMap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CustomMap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GLFont.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\GLFont.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\UIControl.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\UIControl.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\LeoThap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\LeoThap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Controller.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Controller.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Offset.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Offset.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ItemLocker.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SPK_ItemLocker.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CBUtil.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CBUtil.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Bytes.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Bytes.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SkyBox.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\SkyBox.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsBoard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\NewsBoard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Notice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Notice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NoticeSelectServer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\NoticeSelectServer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomNotice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\CustomNotice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GlobalMessage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\GlobalMessage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Config.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Config.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEE92DB-9F87-4658-9B58-215C7319C44E}|Main\\Main.vcxproj|solutionrelative:Main\\Main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewFont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Main\\NewFont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5]5.Main\\Main\\ItemMarket.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Pet_loi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Main\\Pet_loi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 358,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SPK_QuanHam.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_QuanHam.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_QuanHam.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_QuanHam.cpp",
+              "RelativeToolTip": "Main\\SPK_QuanHam.cpp",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAnwHYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T04:17:25.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MiniMap.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMap.cpp",
+              "RelativeDocumentMoniker": "Main\\MiniMap.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMap.cpp",
+              "RelativeToolTip": "Main\\MiniMap.cpp",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAANoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-13T07:16:32.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ThueFlag.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ThueFlag.cpp",
+              "RelativeDocumentMoniker": "Main\\ThueFlag.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ThueFlag.cpp",
+              "RelativeToolTip": "Main\\ThueFlag.cpp",
+              "ViewState": "AgIAALoAAAAAAAAAAAAEwMQAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-22T01:33:08.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CMacroUIEx.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CMacroUIEx.cpp",
+              "RelativeDocumentMoniker": "Main\\CMacroUIEx.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CMacroUIEx.cpp",
+              "RelativeToolTip": "Main\\CMacroUIEx.cpp",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAqwF4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-12T05:54:40.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CSCharacterS13.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CSCharacterS13.cpp",
+              "RelativeDocumentMoniker": "Main\\CSCharacterS13.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CSCharacterS13.cpp",
+              "RelativeToolTip": "Main\\CSCharacterS13.cpp",
+              "ViewState": "AgIAAC4DAAAAAAAAAAAEwDYDAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T06:35:03.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SPK_MobileAvt.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_MobileAvt.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_MobileAvt.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_MobileAvt.cpp",
+              "RelativeToolTip": "Main\\SPK_MobileAvt.cpp",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAEwBMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-16T04:53:11.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SPK_NewVip.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_NewVip.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_NewVip.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_NewVip.cpp",
+              "RelativeToolTip": "Main\\SPK_NewVip.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-11T03:36:07.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Interface.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Interface.cpp",
+              "RelativeDocumentMoniker": "Main\\Interface.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Interface.cpp",
+              "RelativeToolTip": "Main\\Interface.cpp",
+              "ViewState": "AgIAAEsUAAAAAAAAAAAewFcUAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-13T07:50:09.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Interface.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Interface.h",
+              "RelativeDocumentMoniker": "Main\\Interface.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Interface.h",
+              "RelativeToolTip": "Main\\Interface.h",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAnwO4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-13T07:49:13.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Protocol.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protocol.cpp",
+              "RelativeDocumentMoniker": "Main\\Protocol.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protocol.cpp",
+              "RelativeToolTip": "Main\\Protocol.cpp",
+              "ViewState": "AgIAAMkBAAAAAAAAAAAIwNkBAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-11T06:39:30.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SPK_EventClick.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_EventClick.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_EventClick.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_EventClick.cpp",
+              "RelativeToolTip": "Main\\SPK_EventClick.cpp",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAnwCAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-06T02:46:14.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Protect.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protect.h",
+              "RelativeDocumentMoniker": "Main\\Protect.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protect.h",
+              "RelativeToolTip": "Main\\Protect.h",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAowFgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-22T05:26:44.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Main.rc",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.rc",
+              "RelativeDocumentMoniker": "Main\\Main.rc",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.rc",
+              "RelativeToolTip": "Main\\Main.rc",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAIwFUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-04-11T05:49:10.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HWID.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HWID.cpp",
+              "RelativeDocumentMoniker": "Main\\HWID.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HWID.cpp",
+              "RelativeToolTip": "Main\\HWID.cpp",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAewFkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-11T05:48:27.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.cpp",
+              "RelativeDocumentMoniker": "Main\\Main.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.cpp",
+              "RelativeToolTip": "Main\\Main.cpp",
+              "ViewState": "AgIAAHwCAAAAAAAAAAAUwIcCAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-01T13:52:24.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Protect.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protect.cpp",
+              "RelativeDocumentMoniker": "Main\\Protect.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protect.cpp",
+              "RelativeToolTip": "Main\\Protect.cpp",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAmwPsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-13T08:08:57.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MiniMap.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMap.h",
+              "RelativeDocumentMoniker": "Main\\MiniMap.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMap.h",
+              "RelativeToolTip": "Main\\MiniMap.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-13T07:16:17.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MiniMapTron.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMapTron.cpp",
+              "RelativeDocumentMoniker": "Main\\MiniMapTron.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\MiniMapTron.cpp",
+              "RelativeToolTip": "Main\\MiniMapTron.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMsCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-13T12:48:43.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Central.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Central.cpp",
+              "RelativeDocumentMoniker": "Main\\Central.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Central.cpp",
+              "RelativeToolTip": "Main\\Central.cpp",
+              "ViewState": "AgIAAEwDAAAAAAAAAAApwFQDAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-18T13:39:23.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Ranking.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Ranking.cpp",
+              "RelativeDocumentMoniker": "Main\\Ranking.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Ranking.cpp",
+              "RelativeToolTip": "Main\\Ranking.cpp",
+              "ViewState": "AgIAAJ8BAAAAAAAAAAAiwKkBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T23:53:19.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Ranking.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Ranking.h",
+              "RelativeDocumentMoniker": "Main\\Ranking.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Ranking.h",
+              "RelativeToolTip": "Main\\Ranking.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-16T00:10:45.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Controller.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Controller.cpp",
+              "RelativeDocumentMoniker": "Main\\Controller.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Controller.cpp",
+              "RelativeToolTip": "Main\\Controller.cpp",
+              "ViewState": "AgIAAKwAAAAAAAAAAAD4v7gAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-14T03:37:32.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NewUIMyInventory.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewUIMyInventory.cpp",
+              "RelativeDocumentMoniker": "Main\\NewUIMyInventory.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewUIMyInventory.cpp",
+              "RelativeToolTip": "Main\\NewUIMyInventory.cpp",
+              "ViewState": "AgIAAGYFAAAAAAAAAAAqwIMFAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-17T12:02:12.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CharacterMachine.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CharacterMachine.cpp",
+              "RelativeDocumentMoniker": "Main\\CharacterMachine.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CharacterMachine.cpp",
+              "RelativeToolTip": "Main\\CharacterMachine.cpp",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAqwGQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-13T04:44:34.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomRankUser.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomRankUser.cpp",
+              "RelativeDocumentMoniker": "Main\\CustomRankUser.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomRankUser.cpp",
+              "RelativeToolTip": "Main\\CustomRankUser.cpp",
+              "ViewState": "AgIAAHgCAAAAAAAAAAD4v54CAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-01T13:02:01.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "WindowsStruct.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WindowsStruct.cpp",
+              "RelativeDocumentMoniker": "Main\\WindowsStruct.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WindowsStruct.cpp",
+              "RelativeToolTip": "Main\\WindowsStruct.cpp",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAqwHYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T02:53:41.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SPK_ToolKit.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ToolKit.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_ToolKit.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ToolKit.cpp",
+              "RelativeToolTip": "Main\\SPK_ToolKit.cpp",
+              "ViewState": "AgIAAC8CAAAAAAAAAAAkwDkCAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-16T02:48:43.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NewsSystem.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsSystem.h",
+              "RelativeDocumentMoniker": "Main\\NewsSystem.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsSystem.h",
+              "RelativeToolTip": "Main\\NewsSystem.h",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAqwFwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-03T07:35:08.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NewsSystem.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsSystem.cpp",
+              "RelativeDocumentMoniker": "Main\\NewsSystem.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsSystem.cpp",
+              "RelativeToolTip": "Main\\NewsSystem.cpp",
+              "ViewState": "AgIAAIgDAAAAAAAAAAAwwJYDAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-03T03:25:17.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DailyReward.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\DailyReward.cpp",
+              "RelativeDocumentMoniker": "Main\\DailyReward.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\DailyReward.cpp",
+              "RelativeToolTip": "Main\\DailyReward.cpp",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAiwFcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-07T17:54:52.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ItemTooltip.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ItemTooltip.cpp",
+              "RelativeDocumentMoniker": "Main\\ItemTooltip.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ItemTooltip.cpp",
+              "RelativeToolTip": "Main\\ItemTooltip.cpp",
+              "ViewState": "AgIAAFwAAAAAAAAAAAASwG0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T04:06:29.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Pet.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Pet.cpp",
+              "RelativeDocumentMoniker": "Main\\Pet.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Pet.cpp",
+              "RelativeToolTip": "Main\\Pet.cpp",
+              "ViewState": "AgIAAHwCAAAAAAAAAAAiwIUCAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-23T05:07:52.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Config.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Config.h",
+              "RelativeDocumentMoniker": "Main\\Config.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Config.h",
+              "RelativeToolTip": "Main\\Config.h",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAAK4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-13T14:35:52.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Protocol.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protocol.h",
+              "RelativeDocumentMoniker": "Main\\Protocol.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Protocol.h",
+              "RelativeToolTip": "Main\\Protocol.h",
+              "ViewState": "AgIAADMBAAAAAAAAAAAqwEQBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-17T03:25:08.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Luna_CNewflag.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Luna_CNewflag.cpp",
+              "RelativeDocumentMoniker": "Main\\Luna_CNewflag.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Luna_CNewflag.cpp",
+              "RelativeToolTip": "Main\\Luna_CNewflag.cpp",
+              "ViewState": "AgIAALUAAAAAAAAAAAAiwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-21T14:25:14.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HealthBar.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HealthBar.cpp",
+              "RelativeDocumentMoniker": "Main\\HealthBar.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HealthBar.cpp",
+              "RelativeToolTip": "Main\\HealthBar.cpp",
+              "ViewState": "AgIAAG4AAAAAAAAAAAASwH0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-21T15:19:53.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "User.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\User.cpp",
+              "RelativeDocumentMoniker": "Main\\User.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\User.cpp",
+              "RelativeToolTip": "Main\\User.cpp",
+              "ViewState": "AgIAAD0AAAAAAAAAAAASwEMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-20T13:49:15.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Pet_loi.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Pet_loi.cpp",
+              "RelativeDocumentMoniker": "Main\\Pet_loi.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Pet_loi.cpp",
+              "RelativeToolTip": "Main\\Pet_loi.cpp",
+              "ViewState": "AgIAANUCAAAAAAAAAAAQwPcCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-23T05:24:10.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SPK_DameRender.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_DameRender.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_DameRender.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_DameRender.cpp",
+              "RelativeToolTip": "Main\\SPK_DameRender.cpp",
+              "ViewState": "AgIAAP0AAAAAAAAAAAASwKQBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-20T13:52:49.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "User.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\User.h",
+              "RelativeDocumentMoniker": "Main\\User.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\User.h",
+              "RelativeToolTip": "Main\\User.h",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAqwEsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-17T03:07:41.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Luna_CNewflag.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Luna_CNewflag.h",
+              "RelativeDocumentMoniker": "Main\\Luna_CNewflag.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Luna_CNewflag.h",
+              "RelativeToolTip": "Main\\Luna_CNewflag.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-22T01:50:32.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HealthBar.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HealthBar.h",
+              "RelativeDocumentMoniker": "Main\\HealthBar.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HealthBar.h",
+              "RelativeToolTip": "Main\\HealthBar.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-21T15:23:13.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "WSclient.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WSclient.cpp",
+              "RelativeDocumentMoniker": "Main\\WSclient.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WSclient.cpp",
+              "RelativeToolTip": "Main\\WSclient.cpp",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAHcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-21T08:03:56.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BuffIcon.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\BuffIcon.cpp",
+              "RelativeDocumentMoniker": "Main\\BuffIcon.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\BuffIcon.cpp",
+              "RelativeToolTip": "Main\\BuffIcon.cpp",
+              "ViewState": "AgIAAGsAAAAAAAAAAAASwIEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-21T07:45:07.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CustomFont.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomFont.cpp",
+              "RelativeDocumentMoniker": "Main\\CustomFont.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomFont.cpp",
+              "RelativeToolTip": "Main\\CustomFont.cpp",
+              "ViewState": "AgIAAAsAAAAAAAAAAAASwBwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-13T19:17:25.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Main.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.h",
+              "RelativeDocumentMoniker": "Main\\Main.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Main.h",
+              "RelativeToolTip": "Main\\Main.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-13T12:42:37.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginMainWin.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\LoginMainWin.cpp",
+              "RelativeDocumentMoniker": "Main\\LoginMainWin.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\LoginMainWin.cpp",
+              "RelativeToolTip": "Main\\LoginMainWin.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-25T16:33:04.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Reconnect.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Reconnect.cpp",
+              "RelativeDocumentMoniker": "Main\\Reconnect.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Reconnect.cpp",
+              "RelativeToolTip": "Main\\Reconnect.cpp",
+              "ViewState": "AgIAAOEAAAAAAAAAAADwv+4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-11T03:42:14.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CustomFont.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomFont.h",
+              "RelativeDocumentMoniker": "Main\\CustomFont.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomFont.h",
+              "RelativeToolTip": "Main\\CustomFont.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-07T17:34:59.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Text.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Text.cpp",
+              "RelativeDocumentMoniker": "Main\\Text.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Text.cpp",
+              "RelativeToolTip": "Main\\Text.cpp",
+              "ViewState": "AgIAAHEBAAAAAAAAAAAqwIEBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-03T03:35:35.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "WindowsQuest.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WindowsQuest.cpp",
+              "RelativeDocumentMoniker": "Main\\WindowsQuest.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\WindowsQuest.cpp",
+              "RelativeToolTip": "Main\\WindowsQuest.cpp",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAIwLoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-13T03:41:39.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CustomRankUser.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomRankUser.h",
+              "RelativeDocumentMoniker": "Main\\CustomRankUser.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomRankUser.h",
+              "RelativeToolTip": "Main\\CustomRankUser.h",
+              "ViewState": "AgIAAE4AAAAAAAAAAAApwGgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-01-01T13:22:08.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ViewCharItem.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ViewCharItem.h",
+              "RelativeDocumentMoniker": "Main\\ViewCharItem.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ViewCharItem.h",
+              "RelativeToolTip": "Main\\ViewCharItem.h",
+              "ViewState": "AgIAACAAAAAAAAAAAAApwC0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-15T23:13:47.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Defines.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Defines.h",
+              "RelativeDocumentMoniker": "Main\\Defines.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Defines.h",
+              "RelativeToolTip": "Main\\Defines.h",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAjwAYBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-13T14:44:40.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SPK_ToolKit.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ToolKit.h",
+              "RelativeDocumentMoniker": "Main\\SPK_ToolKit.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ToolKit.h",
+              "RelativeToolTip": "Main\\SPK_ToolKit.h",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxUAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-16T02:49:19.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ChoTroi.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ChoTroi.cpp",
+              "RelativeDocumentMoniker": "Main\\ChoTroi.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ChoTroi.cpp",
+              "RelativeToolTip": "Main\\ChoTroi.cpp",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAjwPMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T22:22:30.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "SPK_CongPoint.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CongPoint.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_CongPoint.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CongPoint.cpp",
+              "RelativeToolTip": "Main\\SPK_CongPoint.cpp",
+              "ViewState": "AgIAAL8BAAAAAAAAAAAjwNEBAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T22:03:28.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "SItemOption.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SItemOption.cpp",
+              "RelativeDocumentMoniker": "Main\\SItemOption.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SItemOption.cpp",
+              "RelativeToolTip": "Main\\SItemOption.cpp",
+              "ViewState": "AgIAACwCAAAAAAAAAAAjwEECAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T04:10:42.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CustomLucChien.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomLucChien.cpp",
+              "RelativeDocumentMoniker": "Main\\CustomLucChien.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomLucChien.cpp",
+              "RelativeToolTip": "Main\\CustomLucChien.cpp",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAjwHkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T04:05:43.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ItemTooltip.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ItemTooltip.h",
+              "RelativeDocumentMoniker": "Main\\ItemTooltip.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ItemTooltip.h",
+              "RelativeToolTip": "Main\\ItemTooltip.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-15T04:07:03.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "JCSceneCreate.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\JCSceneCreate.cpp",
+              "RelativeDocumentMoniker": "Main\\JCSceneCreate.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\JCSceneCreate.cpp",
+              "RelativeToolTip": "Main\\JCSceneCreate.cpp",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T03:58:12.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Central.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Central.h",
+              "RelativeDocumentMoniker": "Main\\Central.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Central.h",
+              "RelativeToolTip": "Main\\Central.h",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-18T13:39:46.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CUIMng.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CUIMng.cpp",
+              "RelativeDocumentMoniker": "Main\\CUIMng.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CUIMng.cpp",
+              "RelativeToolTip": "Main\\CUIMng.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-15T03:06:00.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "SPK_ItemLocker.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ItemLocker.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_ItemLocker.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ItemLocker.cpp",
+              "RelativeToolTip": "Main\\SPK_ItemLocker.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAADwvy8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-13T12:41:56.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Common.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Common.h",
+              "RelativeDocumentMoniker": "Main\\Common.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Common.h",
+              "RelativeToolTip": "Main\\Common.h",
+              "ViewState": "AgIAABsAAAAAAAAAAAAjwCgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-13T05:22:20.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Notice.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Notice.cpp",
+              "RelativeDocumentMoniker": "Main\\Notice.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Notice.cpp",
+              "RelativeToolTip": "Main\\Notice.cpp",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAjwFkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-03T03:30:33.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CB_ArenaPvP.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CB_ArenaPvP.cpp",
+              "RelativeDocumentMoniker": "Main\\CB_ArenaPvP.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CB_ArenaPvP.cpp",
+              "RelativeToolTip": "Main\\CB_ArenaPvP.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAjwBIAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-12T07:28:15.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Common.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Common.cpp",
+              "RelativeDocumentMoniker": "Main\\Common.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Common.cpp",
+              "RelativeToolTip": "Main\\Common.cpp",
+              "ViewState": "AgIAABYAAAAAAAAAAAAjwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-21T19:53:20.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "NewsBoard.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsBoard.cpp",
+              "RelativeDocumentMoniker": "Main\\NewsBoard.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsBoard.cpp",
+              "RelativeToolTip": "Main\\NewsBoard.cpp",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAqwJIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-14T04:19:36.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "NoticeSelectServer.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NoticeSelectServer.cpp",
+              "RelativeDocumentMoniker": "Main\\NoticeSelectServer.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NoticeSelectServer.cpp",
+              "RelativeToolTip": "Main\\NoticeSelectServer.cpp",
+              "ViewState": "AgIAAEoAAAAAAAAAAAASwFkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-13T19:11:54.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "SPK_ThanMa.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ThanMa.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_ThanMa.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ThanMa.cpp",
+              "RelativeToolTip": "Main\\SPK_ThanMa.cpp",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAIYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-11T03:50:25.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "postInterface.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\postInterface.h",
+              "RelativeDocumentMoniker": "Main\\postInterface.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\postInterface.h",
+              "RelativeToolTip": "Main\\postInterface.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-11T03:24:47.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "SPK_CtcMini.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CtcMini.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_CtcMini.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CtcMini.cpp",
+              "RelativeToolTip": "Main\\SPK_CtcMini.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-11T03:23:06.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ServerInfo.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ServerInfo.cpp",
+              "RelativeDocumentMoniker": "Main\\ServerInfo.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\ServerInfo.cpp",
+              "RelativeToolTip": "Main\\ServerInfo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-10T14:16:42.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "GlobalMessage.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GlobalMessage.cpp",
+              "RelativeDocumentMoniker": "Main\\GlobalMessage.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GlobalMessage.cpp",
+              "RelativeToolTip": "Main\\GlobalMessage.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-13T18:43:19.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "HackCheck.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HackCheck.cpp",
+              "RelativeDocumentMoniker": "Main\\HackCheck.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HackCheck.cpp",
+              "RelativeToolTip": "Main\\HackCheck.cpp",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAqwIsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-04T08:09:51.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Import.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Import.h",
+              "RelativeDocumentMoniker": "Main\\Import.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Import.h",
+              "RelativeToolTip": "Main\\Import.h",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAqwP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-14T13:43:34.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "HackCheck.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HackCheck.h",
+              "RelativeDocumentMoniker": "Main\\HackCheck.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\HackCheck.h",
+              "RelativeToolTip": "Main\\HackCheck.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-04T08:14:56.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "ItemMarket.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5]5.Main\\Main\\ItemMarket.cpp",
+              "RelativeDocumentMoniker": "..\\[v5_2025_OK_v5]5.Main\\Main\\ItemMarket.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5]5.Main\\Main\\ItemMarket.cpp",
+              "RelativeToolTip": "..\\[v5_2025_OK_v5]5.Main\\Main\\ItemMarket.cpp",
+              "ViewState": "AgIAAPMBAAAAAAAAAAAAAP8BAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-26T04:56:55.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "SPK_CongHuongV2.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CongHuongV2.cpp",
+              "RelativeDocumentMoniker": "Main\\SPK_CongHuongV2.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_CongHuongV2.cpp",
+              "RelativeToolTip": "Main\\SPK_CongHuongV2.cpp",
+              "ViewState": "AgIAAIYBAAAAAAAAAAApwJoBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-25T12:35:36.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Util.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Util.cpp",
+              "RelativeDocumentMoniker": "Main\\Util.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Util.cpp",
+              "RelativeToolTip": "Main\\Util.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-25T04:19:27.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CustomMap.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomMap.cpp",
+              "RelativeDocumentMoniker": "Main\\CustomMap.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomMap.cpp",
+              "RelativeToolTip": "Main\\CustomMap.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-20T04:36:34.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "GLFont.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GLFont.cpp",
+              "RelativeDocumentMoniker": "Main\\GLFont.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GLFont.cpp",
+              "RelativeToolTip": "Main\\GLFont.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-20T02:53:08.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "UIControl.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\UIControl.h",
+              "RelativeDocumentMoniker": "Main\\UIControl.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\UIControl.h",
+              "RelativeToolTip": "Main\\UIControl.h",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-20T02:57:00.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "LeoThap.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\LeoThap.cpp",
+              "RelativeDocumentMoniker": "Main\\LeoThap.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\LeoThap.cpp",
+              "RelativeToolTip": "Main\\LeoThap.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-20T02:24:55.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Controller.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Controller.h",
+              "RelativeDocumentMoniker": "Main\\Controller.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Controller.h",
+              "RelativeToolTip": "Main\\Controller.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-18T14:03:35.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Offset.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Offset.h",
+              "RelativeDocumentMoniker": "Main\\Offset.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Offset.h",
+              "RelativeToolTip": "Main\\Offset.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-18T14:06:39.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Item.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Item.h",
+              "RelativeDocumentMoniker": "Main\\Item.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Item.h",
+              "RelativeToolTip": "Main\\Item.h",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-18T13:45:46.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "SPK_ItemLocker.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ItemLocker.h",
+              "RelativeDocumentMoniker": "Main\\SPK_ItemLocker.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SPK_ItemLocker.h",
+              "RelativeToolTip": "Main\\SPK_ItemLocker.h",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAEwM4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-17T06:43:20.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "CBUtil.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CBUtil.cpp",
+              "RelativeDocumentMoniker": "Main\\CBUtil.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CBUtil.cpp",
+              "RelativeToolTip": "Main\\CBUtil.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-17T06:52:20.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Bytes.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Bytes.cpp",
+              "RelativeDocumentMoniker": "Main\\Bytes.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Bytes.cpp",
+              "RelativeToolTip": "Main\\Bytes.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-01T04:32:20.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "SkyBox.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SkyBox.cpp",
+              "RelativeDocumentMoniker": "Main\\SkyBox.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\SkyBox.cpp",
+              "RelativeToolTip": "Main\\SkyBox.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-17T02:49:34.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "NewsBoard.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsBoard.h",
+              "RelativeDocumentMoniker": "Main\\NewsBoard.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewsBoard.h",
+              "RelativeToolTip": "Main\\NewsBoard.h",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAmwGoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-16T03:46:04.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Notice.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Notice.h",
+              "RelativeDocumentMoniker": "Main\\Notice.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\Notice.h",
+              "RelativeToolTip": "Main\\Notice.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-13T19:34:15.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "NoticeSelectServer.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NoticeSelectServer.h",
+              "RelativeDocumentMoniker": "Main\\NoticeSelectServer.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NoticeSelectServer.h",
+              "RelativeToolTip": "Main\\NoticeSelectServer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-14T05:42:09.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "CustomNotice.cpp",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomNotice.cpp",
+              "RelativeDocumentMoniker": "Main\\CustomNotice.cpp",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\CustomNotice.cpp",
+              "RelativeToolTip": "Main\\CustomNotice.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-13T14:35:41.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "GlobalMessage.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GlobalMessage.h",
+              "RelativeDocumentMoniker": "Main\\GlobalMessage.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\GlobalMessage.h",
+              "RelativeToolTip": "Main\\GlobalMessage.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-13T18:48:37.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "NewFont.h",
+              "DocumentMoniker": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewFont.h",
+              "RelativeDocumentMoniker": "Main\\NewFont.h",
+              "ToolTip": "D:\\Source MU\\from VN\\[Zalo_spk_fix_disBXH]SV2M\\Source\\[v5_2025_OK_v5_upNewsG3_Ok]5.Main\\Main\\NewFont.h",
+              "RelativeToolTip": "Main\\NewFont.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-13T18:45:21.088Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 286,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 365,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 469,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 119,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{68487888-204a-11d3-87eb-00c04f7971a5}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
